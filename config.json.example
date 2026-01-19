@@ -1,0 +1,13 @@
+{
+  "tmdb": {
+    "api_key": "YOUR_TMDB_API_KEY_HERE",
+    "timeout": 5
+  },
+  "epg": {
+    "url": "http://your-epg-server:port/output/epg",
+    "file": "epg.xml"
+  },
+  "database": {
+    "file": "programmes.db"
+  }
+}

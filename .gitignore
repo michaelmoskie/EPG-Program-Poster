@@ -1,0 +1,34 @@
+# Configuration files with secrets
+config.json
+
+# Database files
+*.db
+programmes.db
+
+# EPG files
+epg.xml
+epg_with_posters.xml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
