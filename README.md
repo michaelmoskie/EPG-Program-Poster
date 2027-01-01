@@ -186,3 +186,5 @@ This project is provided as-is for personal use.
 ## Contributing
 
 Feel free to modify and improve this project for your needs!
+
+![Repo views](https://views.michaelmoskie.com/repo/EPG-Program-Poster.svg)
